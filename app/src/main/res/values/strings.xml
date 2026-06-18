@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Block Master</string>
+    <string name="score_label">SCORE</string>
+    <string name="level_label">LEVEL</string>
+    <string name="lines_label">LINES</string>
+    <string name="next_label">NEXT</string>
+    <string name="pause_button">PAUSE</string>
+    <string name="resume_button">RESUME</string>
+    <string name="restart_button">RESTART</string>
+    <string name="game_over_title">GAME OVER</string>
+    <string name="game_paused_title">PAUSED</string>
+    <string name="final_score">Score: %d</string>
+    <string name="btn_left">◀</string>
+    <string name="btn_right">▶</string>
+    <string name="btn_rotate">↻</string>
+    <string name="btn_soft_drop">▼</string>
+    <string name="btn_hard_drop">⏬</string>
+</resources>

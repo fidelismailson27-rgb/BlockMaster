@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF1A237E</color>
+    <color name="primary_dark">#FF0D1042</color>
+    <color name="accent">#FFFFAB00</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="board_background">#FF0A0A2E</color>
+    <color name="board_grid">#FF1A1A4E</color>
+    <color name="piece_I">#FF00E5FF</color>
+    <color name="piece_O">#FFFFEB3B</color>
+    <color name="piece_T">#FFAA00FF</color>
+    <color name="piece_S">#FF76FF03</color>
+    <color name="piece_Z">#FFFF1744</color>
+    <color name="piece_J">#FF2979FF</color>
+    <color name="piece_L">#FFFF9100</color>
+    <color name="ghost_alpha">#40FFFFFF</color>
+    <color name="button_bg">#FF2A2A6E</color>
+    <color name="button_pressed">#FF3A3A8E</color>
+    <color name="text_score">#FFFFFFFF</color>
+    <color name="game_over_overlay">#CC000000</color>
+    <color name="status_bar">#FF0D1042</color>
+</resources>
