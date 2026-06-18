@@ -61,7 +61,7 @@ class GameViewModel : ViewModel() {
         _level.value = 1
         _linesCleared.value = 0
         _gameState.value = GameState.PLAYING
-        nextPiece.value = randomType()
+        _nextPiece.value = randomType()
         spawnPiece()
         startDropLoop()
     }

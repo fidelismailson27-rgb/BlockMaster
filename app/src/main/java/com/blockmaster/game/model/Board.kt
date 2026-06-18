@@ -6,7 +6,7 @@ package com.blockmaster.game.model
  */
 class Board(val rows: Int = 20, val cols: Int = 10) {
 
-    private val grid: Array<Array<TetrominoType?>> = Array(rows) { Array(cols) { null } }
+    private val grid: MutableList<MutableList<TetrominoType?>> = MutableList(rows) { MutableList(cols) { null } }
 
     /**
      * Checks if the given tetromino position is valid (within bounds and no collision).
@@ -64,7 +64,7 @@ class Board(val rows: Int = 20, val cols: Int = 10) {
 
         for (r in rowsToRemove.sortedDescending()) {
             grid.removeAt(r)
-            grid.add(Array(cols) { null })
+            grid.add(MutableList(cols) { null })
         }
 
         return linesCleared
@@ -102,5 +102,7 @@ class Board(val rows: Int = 20, val cols: Int = 10) {
     /**
      * Gets the grid data for rendering.
      */
-    fun getGrid(): Array<Array<TetrominoType?>> = grid
+    fun getGrid(): Array<Array<TetrominoType?>> {
+        return Array(rows) { r -> Array(cols) { c -> grid[r][c] } }
+    }
 }

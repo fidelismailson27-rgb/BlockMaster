@@ -11,7 +11,6 @@ import com.blockmaster.game.view.GameView
 import com.blockmaster.game.view.NextPieceView
 import com.blockmaster.game.viewmodel.GameViewModel
 import kotlinx.coroutines.flow.collectLatest
-import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -86,7 +85,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         activityScope.launch {
-            viewModel.nextPiece.distinctUntilChanged().collectLatest { type ->
+            viewModel.nextPiece.collectLatest { type ->
                 nextPieceView.setNextPiece(type)
             }
         }
@@ -117,7 +116,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         activityScope.launch {
-            viewModel.gameState.distinctUntilChanged().collectLatest { state ->
+            viewModel.gameState.collectLatest { state ->
                 when (state) {
                     GameState.GAME_OVER -> showGameOver()
                     GameState.PAUSED -> showPaused()
